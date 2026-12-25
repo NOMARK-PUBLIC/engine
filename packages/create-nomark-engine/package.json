@@ -1,0 +1,40 @@
+{
+  "name": "nomark-engine",
+  "version": "0.1.2",
+  "description": "Set up @nomark-ai/engine in your project — ledger, AI context, and quick-start in under 60 seconds",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "nomark-engine": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "node --test 'tests/*.test.js'",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NOMARK-PUBLIC/engine.git",
+    "directory": "packages/create-nomark-engine"
+  },
+  "keywords": [
+    "nomark",
+    "ai",
+    "agent",
+    "preferences",
+    "setup",
+    "cli"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "nomark-engine-root",
+  "private": true,
+  "packageManager": "pnpm@11.9.0"
+}

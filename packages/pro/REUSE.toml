@@ -1,0 +1,9 @@
+version = 1
+
+# Public source (owner decision 2026-12-24: published from NOMARK-PUBLIC/engine).
+# Carve-out from the monorepo proprietary default, matching the package manifest.
+[[annotations]]
+path = ["**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 NOMARK"
+SPDX-License-Identifier = "BUSL-1.1"
