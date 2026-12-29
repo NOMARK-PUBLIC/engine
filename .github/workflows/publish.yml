@@ -4,7 +4,7 @@ on:
     inputs:
       package:
         type: choice
-        options: [engine, pro, create-nomark-engine]
+        options: [engine, create-nomark-engine]
         required: true
 permissions:
   contents: read
