@@ -221,7 +221,7 @@ function main(): void {
   console.log()
   printQuickStart(project)
 
-  console.log(`${DIM}  Docs: https://github.com/NOMARJ/nomark-sdk${RESET}`)
+  console.log(`${DIM}  Docs: https://github.com/NOMARK-PUBLIC/engine${RESET}`)
   console.log()
 }
 

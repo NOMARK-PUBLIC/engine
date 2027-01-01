@@ -54,7 +54,7 @@
     "url": "git+https://github.com/NOMARK-PUBLIC/engine.git",
     "directory": "packages/engine"
   },
-  "homepage": "https://github.com/NOMARJ/nomark-sdk#readme",
+  "homepage": "https://github.com/NOMARK-PUBLIC/engine/tree/main/packages/engine#readme",
   "keywords": [
     "nomark",
     "ai",

@@ -29,8 +29,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/NOMARJ/nomark-sdk"
-Repository = "https://github.com/NOMARJ/nomark-sdk"
+Homepage = "https://github.com/NOMARK-PUBLIC/engine"
+Repository = "https://github.com/NOMARK-PUBLIC/engine"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/nomark_engine"]

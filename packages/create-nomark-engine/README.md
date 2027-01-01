@@ -1,6 +1,6 @@
 # nomark-engine
 
-Set up [`@nomark-ai/engine`](https://github.com/NOMARJ/nomark-sdk/tree/main/packages/engine) in your project — ledger, AI context, and quick-start in under 60 seconds.
+Set up [`@nomark-ai/engine`](https://github.com/NOMARK-PUBLIC/engine/tree/main/packages/engine) in your project — ledger, AI context, and quick-start in under 60 seconds.
 
 ## Usage
 
